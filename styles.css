@@ -1,0 +1,54 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Satisfy", cursive;
+  font-size: 1.1em;
+}
+
+body {
+  background-color: #1e2939;
+}
+
+.clock {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  height: 100vh;
+}
+
+.hours {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  background-color: green;
+  width: 100px;
+  height: 100px;
+}
+
+.minutes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  background-color: yellow;
+  width: 100px;
+  height: 100px;
+}
+
+.seconds {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  background-color: red;
+  width: 100px;
+  height: 100px;
+}
